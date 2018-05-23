@@ -1,5 +1,7 @@
 Nuts and Bolts - внутренний Java фреймворк hh.ru для удобного и быстрого создания REST сервисов.
 
+[[How to release new version]]
+
 Используемые технологии:
 
 * [Spring Framework](https://projects.spring.io/spring-framework/)
