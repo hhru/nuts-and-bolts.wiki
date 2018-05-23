@@ -9,7 +9,8 @@ Nuts and Bolts - внутренний Java фреймворк hh.ru для уд�
 
 Используемые технологии:
 
+* [Spring Framework](https://projects.spring.io/spring-framework/)
 * [Jersey](http://jersey.java.net/) 
-* [Grizzley](http://grizzly.java.net/) 
-* [Guice](http://code.google.com/p/google-guice/)
+* [Jetty](https://www.eclipse.org/jetty/)
 * [Hibernate](http://www.hibernate.org/)
+
