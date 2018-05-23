@@ -1,0 +1,15 @@
+1. Merge your branch to master:
+
+```
+git merge <JIRA-ID> master
+```
+
+2. Prepare and release the build:
+
+```
+mvn release:prepare
+mvn release:perform
+```
+
+3. Add notes to your release on the page: https://github.com/hhru/nuts-and-bolts/releases
+
