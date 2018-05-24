@@ -1,4 +1,4 @@
-1. Merge your branch to master:
+1. Merge your branch into master:
 
 ```
 git merge origin/<JIRA-ID> master
