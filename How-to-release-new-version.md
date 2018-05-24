@@ -1,7 +1,7 @@
 1. Merge your branch to master:
 
 ```
-git merge <JIRA-ID> master
+git merge origin/<JIRA-ID> master
 ```
 
 2. Prepare and release the build:
