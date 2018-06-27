@@ -3,7 +3,7 @@
 ```bash
 git checkout master && git pull --ff-only
 
-git merge origin/<JIRA-ID> master
+git merge origin/<JIRA-ID>
 ```
 
 2. Prepare and release the build:
