@@ -8,7 +8,7 @@ git merge origin/<JIRA-ID> master
 
 2. Prepare and release the build:
 
-```
+```bash
 mvn release:prepare
 
 mvn release:perform
