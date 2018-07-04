@@ -1,5 +1,6 @@
 Nuts and Bolts - внутренний Java фреймворк hh.ru для удобного и быстрого создания REST сервисов.
 
+[[Disclaimer]]
 [[How to release new version]]
 
 Используемые технологии:
