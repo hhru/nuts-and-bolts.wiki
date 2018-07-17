@@ -2,7 +2,7 @@ Nuts and Bolts - внутренний Java фреймворк hh.ru для уд�
 
 [[Disclaimer]]
 
-[[How to release new version]]
+[[How to release a new version]]
 
 Используемые технологии:
 
