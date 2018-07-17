@@ -14,7 +14,7 @@ mvn release:prepare
 mvn release:perform
 ```
 
-3. Please write description for your release on the page: https://github.com/hhru/nuts-and-bolts/releases
+3. Please write a description for your release on the page: https://github.com/hhru/nuts-and-bolts/releases
 
    * Put a note if your release breaks backward compatibility: 
      > :exclamation: This release breaks backward compatibility.
