@@ -17,7 +17,7 @@ mvn release:perform
 3. Please write a description for your release on the page: https://github.com/hhru/nuts-and-bolts/releases
 
    * Put a note if your release breaks backward compatibility: 
-     > :exclamation: This release breaks backward compatibility.
+     > :warning: This release breaks backward compatibility.
 
    * Specify instructions for migration if needed. Here is an example: [nuts-and-bolts-parent-4.0.0](https://github.com/hhru/nuts-and-bolts/releases/tag/nuts-and-bolts-parent-4.0.0)
 
