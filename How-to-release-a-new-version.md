@@ -19,6 +19,6 @@ mvn release:perform
    * Put a note if your release breaks backward compatibility: 
      > :exclamation: This release breaks backward compatibility.
 
-   * Specify instructions for migration if needed.
+   * Specify instructions for migration if needed. Here is an example: [nuts-and-bolts-parent-4.0.0](https://github.com/hhru/nuts-and-bolts/releases/tag/nuts-and-bolts-parent-4.0.0)
 
 
