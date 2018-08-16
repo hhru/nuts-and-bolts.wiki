@@ -1,16 +1,14 @@
 1. Merge your branch into master:
 
 ```bash
-git checkout master && git pull --ff-only
-
-git merge origin/<JIRA-ID>
+git checkout master && git pull
+git merge --no-ff origin/<JIRA-ID>
 ```
 
 2. Prepare and release the build:
 
 ```bash
 mvn release:prepare
-
 mvn release:perform
 ```
 
