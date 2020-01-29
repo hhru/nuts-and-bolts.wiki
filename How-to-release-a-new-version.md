@@ -14,3 +14,18 @@ mvn release:perform
 
 3. Please write a brief description of your release on this page: [releases](https://github.com/hhru/nuts-and-bolts/releases)
 
+## IMPORTANT NOTICE: Read before release
+In case when you have intention make **some tricky changes** in nuts-and-bolts with uncertain impact (corner case bugs, performance affect), but you want to give it a go in some real service for testing purpose:
+
+1. Create specific feature branch with the changes and build releases from it without any push to master, until branch is proven to work
+
+2. Release naming convention: current release version with sensible postfix (example: if now release version `4.22.19`, you should create version `4.22.19-<lib_name or some_changes_name>`)
+
+3. Release cmd are still:
+```
+mvn release:prepare
+mvn release:perform
+```
+
+4. If the branch becomes behind master, you can rebase it on top, or you can merge actual master into the branch
+When tests are finally passed - merge your branch to master and release finl nuts-and-bolts releasewith general version w/o postfixes
