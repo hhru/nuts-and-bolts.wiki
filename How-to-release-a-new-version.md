@@ -15,7 +15,7 @@ mvn release:perform
 3. Please write a brief description of your release on this page: [releases](https://github.com/hhru/nuts-and-bolts/releases)
 
 ## IMPORTANT NOTICE: Read before release
-In case when you have intention make **some tricky changes** in nuts-and-bolts with uncertain impact (corner case bugs, performance affect), but you want to give it a go in some real service for testing purpose:
+In case when you have intention to make **some tricky changes** in nuts-and-bolts with uncertain impact (corner case bugs, performance affect), but you want to give it a go in some real service for testing purpose:
 
 1. Create specific feature branch with the changes and build releases from it without any push to master, until branch is proven to work
 
@@ -28,4 +28,4 @@ mvn release:perform
 ```
 
 4. If the branch becomes behind master, you can rebase it on top, or you can merge actual master into the branch
-When tests are finally passed - merge your branch to master and release finl nuts-and-bolts releasewith general version w/o postfixes
+When tests are finally passed - merge your branch to master and release final nuts-and-bolts release with general version w/o postfixes
