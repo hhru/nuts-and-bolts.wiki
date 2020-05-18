@@ -1,3 +1,12 @@
+Now you can release **NaB** here:
+
+https://release.pyn.ru/issues/library
+
+You need Jira task in **need release** status. Just the same application release process.
+
+If you have some problems, please check version in **.hh-release.yaml**
+
+# Old release process (outdated, please don't use)
 1. Merge your branch into master:
 
 ```bash
